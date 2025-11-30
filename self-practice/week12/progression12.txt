@@ -1,0 +1,28 @@
+# การสร้าง Date Object 
+    1.1 การสร้างวันที่และเวลาปัจจุบัน (new Date()) 
+    1.2 การสร้างจาก Milliseconds (new Date(milliseconds)) 
+    1.3 การสร้างจาก String (new Date("YYYY-MM-DD")) 
+    1.4 การสร้างจากตัวเลข (new Date(year, month, day, hours, minutes, seconds, ms)) 
+    1.5 ข้อควรระวัง: Month Index (เดือนเริ่มต้นที่ 0 คือ มกราคม)
+
+# การดึงส่วนประกอบของวันที่ 
+    2.1 การดึงปี (getFullYear()) 
+    2.2 การดึงเดือน (getMonth()) และการแก้ไขเป็นค่าจริง 
+    2.3 การดึงวันในเดือน (getDate()) และวันในสัปดาห์ (getDay()) 
+    2.4 การดึงเวลา (getHours(), getMinutes(), getSeconds(), getMilliseconds()) 
+    2.5 การดึงเวลาในรูปแบบ UTC (Universal Time Coordinated)
+
+# การแก้ไขและกำหนดค่าวันที่ 
+    3.1 การกำหนดปี เดือน วัน (setFullYear(), setMonth(), setDate()) 
+    3.2 การกำหนดเวลา (setHours(), setMinutes(), setSeconds()) 
+    3.3 การคำนวณวันในอนาคต/อดีตโดยการใช้ setDate()
+
+# Format and Display
+    4.1 การแปลงเป็น String พื้นฐาน (toString(), toLocaleString()) 
+    4.2 การดึงเวลาในรูปแบบ Milliseconds (getTime()) 
+    4.3 การใช้งาน Intl.DateTimeFormat (เบื้องต้น) สำหรับการแสดงผลตามภาษาท้องถิ่น
+
+# Date Difference
+    5.1 การหาความแตกต่างระหว่างสองวันที่ในหน่วย Milliseconds 
+    5.2 การแปลง Milliseconds เป็น วินาที นาที ชั่วโมง และวัน 
+    5.3 ตัวอย่างการคำนวณอายุ (Age Calculation)

@@ -1,0 +1,27 @@
+WEEK11:
+
+## พื้นฐาน Asynchronous JavaScript 
+    1.1 ความเข้าใจระหว่าง Synchronous และ Asynchronous 
+    1.2 บทบาทของ JavaScript Event Loop (การทำงานพื้นหลัง) 
+    1.3 การใช้ setTimeout() เพื่อจำลองการทำงานแบบหน่วงเวลา
+
+## Promise
+    2.1 Promise คืออะไร (สถานะ: Pending, Fulfilled, Rejected) 
+    2.2 การสร้าง Promise ด้วยตนเอง (new Promise) 
+    2.3 การจัดการผลลัพธ์ด้วย .then() และ .catch()
+
+## Fetch API 
+    3.1 ไวยากรณ์พื้นฐานของ fetch(url) 
+    3.2 Fetch คืนค่าเป็น Promise 
+    3.3 การจัดการ Response Object (Response.ok, Response.status) 
+    3.4 การแปลง Response เป็น JSON (Response.json())
+
+## REST API 
+    4.1 REST API คืออะไร (แนวคิดพื้นฐาน: Resource, HTTP Methods) 
+    4.2 การดึงข้อมูล (GET Request) จาก API สาธารณะ (เช่น JSONPlaceholder) 
+    4.3 การจัดการข้อผิดพลาดในการดึงข้อมูล (Network Error, HTTP Error)
+
+##  Async/Await
+    5.1 การใช้ async function 
+    5.2 การใช้ await เพื่อรอ Promise ให้เสร็จสิ้น 
+    5.3 การจัดการข้อผิดพลาดด้วย try...catch ใน async/await
